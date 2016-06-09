@@ -1,0 +1,1 @@
+EzyFox is a java framework built on top of SmartFox Server API.
