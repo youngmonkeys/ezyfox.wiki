@@ -1,1 +1,21 @@
 Welcome to the ezyfox wiki!
+
+List of contents
+
+1. **[Introduction] (https://github.com/youngmonkeys/ezyfox/wiki/Introduction)**<br/>
+2. **[Setup Project] (https://github.com/youngmonkeys/ezyfox/wiki/Setup-Project)**<br/>
+3. **[Start Developing] (https://github.com/youngmonkeys/ezyfox/wiki/Start-Developing)**<br/>
+4. **[Deploy Application] (https://github.com/youngmonkeys/ezyfox/wiki/Deploy-Application)**<br/>
+4.1 [Configure File.zone.xml] (https://github.com/youngmonkeys/ezyfox/wiki/Configure-File.zone.xml)<br/>
+5. **[Handle Event] (https://github.com/youngmonkeys/ezyfox/wiki/Handle-Event)**<br/>
+5.1 [Server Initializing] (https://github.com/youngmonkeys/ezyfox/wiki/Initializing-Event)<br/>
+5.2 [Server Ready] (https://github.com/youngmonkeys/ezyfox/wiki/Server-Ready)<br/>
+5.3 [User Login] (https://github.com/youngmonkeys/ezyfox/wiki/User-Login)<br/>
+5.4 [User Logout] (https://github.com/youngmonkeys/ezyfox/wiki/User-Logout)<br/>
+5.3 [User Disconnect] (https://github.com/youngmonkeys/ezyfox/wiki/User-Disconnect)<br/>
+5.5 [User Join Room] (https://github.com/youngmonkeys/ezyfox/wiki/User-Join-Room)<br/>
+5.6 [User Leave Room] (https://github.com/youngmonkeys/ezyfox/wiki/User-Leave-Room)<br/>
+5.7 [User Join Zone] (https://github.com/youngmonkeys/ezyfox/wiki/User-Join-Zone)<br/>
+5.8 [Buddy Initialize] (https://github.com/youngmonkeys/ezyfox/wiki/Buddy-Initialize)<br/>
+5.9 [Buddy Add] (https://github.com/youngmonkeys/ezyfox/wiki/Buddy-Add)<br/>
+5.10 [Buddy Remove] (https://github.com/youngmonkeys/ezyfox/wiki/Buddy-Remove)
