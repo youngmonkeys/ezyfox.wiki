@@ -8,10 +8,6 @@ import com.tvd12.ezyfox.core.content.AppContext;
 
 import lombok.Data;
 
-/**
- * @author tavandung12
- *
- */
 @Data
 @ServerEventHandler(event = ServerEvent.USER_LOGIN)
 public class UserLoginHandler {
