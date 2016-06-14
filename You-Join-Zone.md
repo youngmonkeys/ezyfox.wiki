@@ -1,3 +1,4 @@
+```java
 import com.tvd12.ezyfox.core.annotation.ServerEventHandler;
 import com.tvd12.ezyfox.core.command.JoinRoom;
 import com.tvd12.ezyfox.core.command.Log;
@@ -18,3 +19,4 @@ public class UserJoinZoneHandler {
     }
     
 }
+```
