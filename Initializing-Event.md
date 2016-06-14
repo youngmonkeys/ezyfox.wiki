@@ -1,4 +1,4 @@
-
+```java
 import com.lagente.videopoker.server.GameApplication;
 import com.lagente.videopoker.server.VideoPokerUser;
 import com.tvd12.ezyfox.core.annotation.ServerEventHandler;
@@ -14,3 +14,4 @@ public class ServerInitializingHandler {
     }
     
 }
+```
