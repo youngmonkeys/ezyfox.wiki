@@ -1,5 +1,4 @@
-import java.util.Date;
-
+```java
 import com.tvd12.ezyfox.core.annotation.ServerEventHandler;
 import com.tvd12.ezyfox.core.command.Log;
 import com.tvd12.ezyfox.core.config.ServerEvent;
@@ -17,3 +16,4 @@ public class UserDisconnectHandler {
     }
     
 }
+```
