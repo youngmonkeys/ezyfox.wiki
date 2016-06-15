@@ -1,0 +1,5 @@
+[EzyFox] (https://github.com/youngmonkeys/ezyfox/wiki/Introduction) uses [Lombox] (https://projectlombok.org/features/index.html), so you must install Lombok to your eclipse ide (I think Lombok will help you so much). 
+Installing Lombok is very simple, you can refer to [Lombok Download Site] (https://projectlombok.org/download.html) and follow the tutorial. If you can't install Lombok (follow the tutorial), you can open the [eclipse.ini] (https://wiki.eclipse.org/Eclipse.ini) file and add the line:
+```
+-javaagent:path_to_lombok.jar
+```
