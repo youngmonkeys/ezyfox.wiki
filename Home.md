@@ -22,7 +22,12 @@ List of contents
 5.10 [Buddy Remove] (https://github.com/youngmonkeys/ezyfox/wiki/Buddy-Remove)<br/>
 5.11 [Buddy Block] (https://github.com/youngmonkeys/ezyfox/wiki/Buddy-Block)<br/>
 5.12 [Buddy Message] (https://github.com/youngmonkeys/ezyfox/wiki/Buddy-Message)<br/>
-5.13 [Public Message] (https://github.com/youngmonkeys/ezyfox/wiki/Public-Message)<br/>
-5.14 [Private Message] (https://github.com/youngmonkeys/ezyfox/wiki/Private-Message)<br/>
-5.15 [User Reconnect Try] (https://github.com/youngmonkeys/ezyfox/wiki/User-Reconnect-Try)<br/>
-5.16 [User Reconnect Success] (https://github.com/youngmonkeys/ezyfox/wiki/User-Reconnect-Success)
+5.13 [Buddy Online State Update] (https://github.com/youngmonkeys/ezyfox/wiki/Buddy-Online-State-Update)<br/>
+5.14 [Public Message] (https://github.com/youngmonkeys/ezyfox/wiki/Public-Message)<br/>
+5.15 [Private Message] (https://github.com/youngmonkeys/ezyfox/wiki/Private-Message)<br/>
+5.16 [User Reconnect Try] (https://github.com/youngmonkeys/ezyfox/wiki/User-Reconnect-Try)<br/>
+5.17 [User Reconnect Success] (https://github.com/youngmonkeys/ezyfox/wiki/User-Reconnect-Success)<br/>
+6. **[Listen Request](https://github.com/youngmonkeys/ezyfox/wiki/Listen-and-Response-a-Request)**<br/>
+6.1 [Listen a Request] (https://github.com/youngmonkeys/ezyfox/wiki/Listen-a-Request)<br/>
+6.2 [Listen an Response a Request] (https://github.com/youngmonkeys/ezyfox/wiki/Listen-and-Response-a-Request)<br/>
+6.3 [Intercept a Request] (https://github.com/youngmonkeys/ezyfox/wiki/Intercept-a-Request)
