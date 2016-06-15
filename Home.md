@@ -30,4 +30,6 @@ List of contents
 6. **[Listen Request](https://github.com/youngmonkeys/ezyfox/wiki/Listen-and-Response-a-Request)**<br/>
 6.1 [Listen a Request] (https://github.com/youngmonkeys/ezyfox/wiki/Listen-a-Request)<br/>
 6.2 [Listen an Response a Request] (https://github.com/youngmonkeys/ezyfox/wiki/Listen-and-Response-a-Request)<br/>
-6.3 [Intercept a Request] (https://github.com/youngmonkeys/ezyfox/wiki/Intercept-a-Request)
+6.3 [Intercept a Request] (https://github.com/youngmonkeys/ezyfox/wiki/Intercept-a-Request)<br/>
+7. **[Execute Command] ()**<br/>
+7.1 [AddBuddy] (https://github.com/youngmonkeys/ezyfox/wiki/AddBuddy)
