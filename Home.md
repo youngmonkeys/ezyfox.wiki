@@ -19,4 +19,10 @@ List of contents
 5.7 [User Join Zone] (https://github.com/youngmonkeys/ezyfox/wiki/User-Join-Zone)<br/>
 5.8 [Buddy Initialize] (https://github.com/youngmonkeys/ezyfox/wiki/Buddy-Initialize)<br/>
 5.9 [Buddy Add] (https://github.com/youngmonkeys/ezyfox/wiki/Buddy-Add)<br/>
-5.10 [Buddy Remove] (https://github.com/youngmonkeys/ezyfox/wiki/Buddy-Remove)
+5.10 [Buddy Remove] (https://github.com/youngmonkeys/ezyfox/wiki/Buddy-Remove)<br/>
+5.11 [Buddy Block] (https://github.com/youngmonkeys/ezyfox/wiki/Buddy-Block)<br/>
+5.12 [Buddy Message] (https://github.com/youngmonkeys/ezyfox/wiki/Buddy-Message)<br/>
+5.13 [Public Message] (https://github.com/youngmonkeys/ezyfox/wiki/Public-Message)<br/>
+5.14 [Private Message] (https://github.com/youngmonkeys/ezyfox/wiki/Private-Message)<br/>
+5.15 [User Reconnect Try] (https://github.com/youngmonkeys/ezyfox/wiki/User-Reconnect-Try)<br/>
+5.16 [User Reconnect Success] (https://github.com/youngmonkeys/ezyfox/wiki/User-Reconnect-Success)
