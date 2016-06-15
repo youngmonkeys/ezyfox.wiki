@@ -4,3 +4,4 @@ If you can't install Lombok (follow the tutorial), you can open the [eclipse.ini
 ```
 -javaagent:path_to_lombok.jar
 ```
+path_to_lombok.jar is the path to your downloaded lombok.jar file
