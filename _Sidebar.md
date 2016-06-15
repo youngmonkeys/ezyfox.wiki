@@ -22,6 +22,6 @@
 5.14 [Private Message] (https://github.com/youngmonkeys/ezyfox/wiki/Private-Message)<br/>
 5.15 [User Reconnect Try] (https://github.com/youngmonkeys/ezyfox/wiki/User-Reconnect-Try)<br/>
 5.16 [User Reconnect Success] (https://github.com/youngmonkeys/ezyfox/wiki/User-Reconnect-Success)<br/>
-6. **Listen Request**<br/>
+6. **[Listen Request](https://github.com/youngmonkeys/ezyfox/wiki/Listen-and-Response-a-Request)**<br/>
 6.1 [Listen a Request] (https://github.com/youngmonkeys/ezyfox/wiki/Listen-a-Request)<br/>
 6.2 [Listen an Response a Request] (https://github.com/youngmonkeys/ezyfox/wiki/Listen-and-Response-a-Request)
