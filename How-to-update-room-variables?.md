@@ -1,6 +1,6 @@
 #Answer
 
-To update room variable, use command `UpdateRoom`, example:
+To update room variables, use command `UpdateRoom`, example:
 
 ```java
  context.command(UpdateRoom.class).room(room).execute();
