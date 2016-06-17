@@ -64,7 +64,7 @@ public class UserLoginHandler {
 }
 ```
 
-**3. List and response an client request**
+**3. Listen and response an client request**
 
 - With SmartFox you must pass to 2 steps:
 
