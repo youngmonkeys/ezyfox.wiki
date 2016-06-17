@@ -1,5 +1,4 @@
 ```java
-import com.lagente.videopoker.server.VideoPokerRoom;
 import com.tvd12.ezyfox.core.annotation.ConfigProperty;
 import com.tvd12.ezyfox.core.annotation.ServerEventHandler;
 import com.tvd12.ezyfox.core.command.CreateRoom;
