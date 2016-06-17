@@ -1,4 +1,4 @@
-**[EzyFox] (https://github.com/youngmonkeys/ezyfox)** is a java framework built on top of SmartFox Server API. It tries to help developer make source code easier and quicker, it also guarantees application design is loose coupling.
+**[EzyFox] (https://github.com/youngmonkeys/ezyfox)** is a java framework base on SmartFox Server API. It tries to help developer make source code easier and quicker, it also guarantees application design is loose coupling.
 
 Example:
 
