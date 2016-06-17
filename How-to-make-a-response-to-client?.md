@@ -1,6 +1,6 @@
 #Answer
 
-To make a response to client, use command 'Response', example:
+To make a response to client, use command `Response`, example:
 
 ```java
 context.command(Response.class)
