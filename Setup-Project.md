@@ -2,7 +2,7 @@ To start developing an application you need setup a project for its
 
 **Step 1. Install smartfox server 2x**
 
-To install smartfox server 2x you need download its from [smartfox download page] (http://www.smartfoxserver.com/download/sfs2x#p=installer) and installation is very easy
+To install smartfox server 2x you need download its from [smartfox download page] (http://www.smartfoxserver.com/download/sfs2x#p=installer) and installation (it is very easy)
 
 **Step 2. Install apache maven**
 
