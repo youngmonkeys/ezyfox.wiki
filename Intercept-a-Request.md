@@ -1,5 +1,4 @@
 ```java
-import com.puppet.gamebaivip.GameUser;
 import com.tvd12.ezyfox.core.annotation.ClientRequestListener;
 import com.tvd12.ezyfox.core.annotation.RequestParam;
 import com.tvd12.ezyfox.core.content.AppContext;
