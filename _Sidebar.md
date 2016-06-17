@@ -29,4 +29,5 @@
 6.3 [Intercept a Request] (https://github.com/youngmonkeys/ezyfox/wiki/Intercept-a-Request)<br/>
 7. **[Execute Command] ()**<br/>
 7.1 [AddBuddy] (https://github.com/youngmonkeys/ezyfox/wiki/AddBuddy)<br/>
-7.2 [AddCommand] (https://github.com/youngmonkeys/ezyfox/wiki/AddCommand)
+7.2 [AddCommand] (https://github.com/youngmonkeys/ezyfox/wiki/AddCommand)<br/>
+**FAQ**
