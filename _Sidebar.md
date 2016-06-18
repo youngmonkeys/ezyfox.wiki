@@ -32,6 +32,14 @@
 7. **[Execute Command] ()**<br/>
 7.1 [AddBuddy] (https://github.com/youngmonkeys/ezyfox/wiki/AddBuddy)<br/>
 7.2 [AddCommand] (https://github.com/youngmonkeys/ezyfox/wiki/AddCommand)<br/>
+7.3 [Band User] (https://github.com/youngmonkeys/ezyfox/wiki/BanUser)<br/>
+7.4 [Block Buddy] (https://github.com/youngmonkeys/ezyfox/wiki/BlockBuddy)<br/>
+7.5 [ChangeRoomCapacity] (https://github.com/youngmonkeys/ezyfox/wiki/ChangeRoomCapacity)<br/>
+7.6 [ChangeRoomName] (https://github.com/youngmonkeys/ezyfox/wiki/ChangeRoomName)<br/>
+7.7 [ChangeRoomPassword] (https://github.com/youngmonkeys/ezyfox/wiki/ChangeRoomPassword)<br/>
+7.8 [CreateNPC] (https://github.com/youngmonkeys/ezyfox/wiki/CreateNPC)<br/>
+7.9 [CreateRoom] (https://github.com/youngmonkeys/ezyfox/wiki/CreateRoom)<br/>
+7.10 [DisconnectUser] (https://github.com/youngmonkeys/ezyfox/wiki/DisconnectUser)<br/>
 **[FAQ] (https://github.com/youngmonkeys/ezyfox/wiki/FAQ)**<br>
 [How to update user variables?] (https://github.com/youngmonkeys/ezyfox/wiki/How-to-update-user-variables%3F)<br/>
 [How to update room variables?] (https://github.com/youngmonkeys/ezyfox/wiki/How-to-update-room-variables%3F)<br/>
