@@ -5,6 +5,7 @@
 3. **[Start Developing] (https://github.com/youngmonkeys/ezyfox/wiki/Start-Developing)**<br/>
 4. **[Deploy Application] (https://github.com/youngmonkeys/ezyfox/wiki/Deploy-Application)**<br/>
 4.1 [Configure File.zone.xml] (https://github.com/youngmonkeys/ezyfox/wiki/Configure-File.zone.xml)<br/>
+4.1 [Configure POM File] (https://github.com/youngmonkeys/ezyfox/wiki/Configure-POM-File)<br/>
 5. **[Handle Event] (https://github.com/youngmonkeys/ezyfox/wiki/Handle-Event)**<br/>
 5.1 [Server Initializing] (https://github.com/youngmonkeys/ezyfox/wiki/Initializing-Event)<br/>
 5.2 [Server Ready] (https://github.com/youngmonkeys/ezyfox/wiki/Server-Ready)<br/>
