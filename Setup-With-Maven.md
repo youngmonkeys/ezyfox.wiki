@@ -35,12 +35,12 @@ After install smartfox libraries, you need add them and [ezyfox] (https://github
 <dependency>
 	<groupId>com.tvd12</groupId>
 	<artifactId>ezyfox-sfs2x</artifactId>
-	<version>1.0.0</version>
+	<version>1.0.7</version>
 </dependency>
 <dependency>
 	<groupId>com.tvd12</groupId>
 	<artifactId>ezyfox-core</artifactId>
-	<version>1.0.1</version>
+	<version>1.0.7</version>
 </dependency>
 <dependency>
 	<groupId>com.smartfoxserver</groupId>
