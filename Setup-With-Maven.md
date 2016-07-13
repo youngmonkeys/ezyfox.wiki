@@ -10,7 +10,7 @@ You can download apache maven from [apache maven download page] (https://maven.a
 
 **Step 3. Install eclipse**
 
-Eclipse default supports apache maven, so you only [download] (https://eclipse.org/downloads/) and use its
+Eclipse default supports apache maven, so you only need [download] (https://eclipse.org/downloads/) and use its
 
 **Step 4. Create a maven project**
 
