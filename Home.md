@@ -30,9 +30,10 @@ List of contents
 5.16 [User Reconnect Try] (https://github.com/youngmonkeys/ezyfox/wiki/User-Reconnect-Try)<br/>
 5.17 [User Reconnect Success] (https://github.com/youngmonkeys/ezyfox/wiki/User-Reconnect-Success)<br/>
 6. **[Listen Request](https://github.com/youngmonkeys/ezyfox/wiki/Listen-Request)**<br/>
-6.1 [Listen a Request] (https://github.com/youngmonkeys/ezyfox/wiki/Listen-a-Request)<br/>
-6.2 [Listen an Response a Request] (https://github.com/youngmonkeys/ezyfox/wiki/Listen-and-Response-a-Request)<br/>
-6.3 [Intercept a Request] (https://github.com/youngmonkeys/ezyfox/wiki/Intercept-a-Request)<br/>
+6.1 [Listen a Zone Request] (https://github.com/youngmonkeys/ezyfox/wiki/Listen-a-Request)<br/>
+6.2 [Listen a Room Request] (https://github.com/youngmonkeys/ezyfox/wiki/Listen-a-Room-Request)<br/>
+6.3 [Listen an Response a Request] (https://github.com/youngmonkeys/ezyfox/wiki/Listen-and-Response-a-Request)<br/>
+6.4 [Intercept a Request] (https://github.com/youngmonkeys/ezyfox/wiki/Intercept-a-Request)<br/>
 7. **[Execute Command] ()**<br/>
 7.1 [AddBuddy] (https://github.com/youngmonkeys/ezyfox/wiki/AddBuddy)<br/>
 7.2 [AddCommand] (https://github.com/youngmonkeys/ezyfox/wiki/AddCommand)<br/>
