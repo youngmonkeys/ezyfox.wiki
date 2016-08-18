@@ -1,3 +1,4 @@
+```java
 import com.tvd12.ezyfox.core.annotation.ClientRequestListener;
 import com.tvd12.ezyfox.core.annotation.ClientResponseHandler;
 import com.tvd12.ezyfox.core.annotation.RequestParam;
@@ -31,3 +32,4 @@ public class BetRequestListener {
     }
     
 }
+```
